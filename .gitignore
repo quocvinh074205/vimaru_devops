@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+#Build output
+dist/
+frontend/dist/
+
+#Environment variables
+.env
+*.nev
+!.env.example
+
+#logs & 0s
+*.log
+.DS_Store
+Thumbs.db
+
+docs/
